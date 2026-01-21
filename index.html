@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Business Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>📊 Business Dashboard</h1>
+
+    <div class="card">
+      <h2>Chitty Performance</h2>
+
+      <div class="grid">
+        <div>
+          <p class="label">Target</p>
+          <p class="value" id="target">—</p>
+        </div>
+        <div>
+          <p class="label">Business Done</p>
+          <p class="value" id="done">—</p>
+        </div>
+        <div>
+          <p class="label">% Achieved</p>
+          <p class="value" id="percent">—</p>
+        </div>
+      </div>
+
+      <div class="progress">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>AQI</h2>
+
+      <div class="grid">
+        <div>
+          <p class="label">AQI</p>
+          <p class="value" id="aqi">—</p>
+        </div>
+        <div>
+          <p class="label">AQI Rank</p>
+          <p class="value" id="aqiRank">—</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
